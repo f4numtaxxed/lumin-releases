@@ -1,2 +1,2 @@
-version=5.0.7
-baseurl=https://github.com/f4numtaxxed/lumin-releases/releases/download/v1.21.11-5.0.7/
+version=5.0.8
+baseurl=https://github.com/f4numtaxxed/lumin-releases/releases/download/v1.21.11-5.0.8/
